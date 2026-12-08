@@ -1,0 +1,144 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-24T09:45:00Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Cours SEO & GEO – CREA Genève",
+ "cover": "cover",
+ "order": [
+  "exemple-13",
+  "ex-part1",
+  "ex-client",
+  "ex-enjeux",
+  "ex-actions",
+  "ex-part2",
+  "ex-cibles-vue",
+  "ex-camille",
+  "ex-marc",
+  "ex-lea",
+  "ex-recherche",
+  "ex-strategie",
+  "ex-prod-cirage",
+  "ex-prod-semelles",
+  "ex-prod-lacets",
+  "ex-serv-ressemelage",
+  "ex-serv-talons",
+  "ex-serv-sacs",
+  "ex-part3",
+  "ex-seo-def",
+  "ex-seo-int-prod-cirage",
+  "ex-seo-int-prod-semelles",
+  "ex-seo-int-prod-lacets",
+  "ex-seo-int-serv-ressemelage",
+  "ex-seo-int-serv-talons",
+  "ex-seo-int-serv-sacs",
+  "ex-seo-brief-prod-cirage",
+  "ex-seo-brief-prod-cirage-2",
+  "ex-seo-brief-prod-semelles",
+  "ex-seo-brief-prod-semelles-2",
+  "ex-seo-brief-prod-lacets",
+  "ex-seo-brief-prod-lacets-2",
+  "ex-seo-brief-serv-ressemelage",
+  "ex-seo-brief-serv-ressemelage-2",
+  "ex-seo-brief-serv-talons",
+  "ex-seo-brief-serv-talons-2",
+  "ex-seo-brief-serv-sacs",
+  "ex-seo-brief-serv-sacs-2",
+  "ex-part4",
+  "ex-ia-def",
+  "ex-geo-strategie",
+  "ex-geo-detail",
+  "ex-part5",
+  "ex-maps-def",
+  "ex-gbp-description",
+  "ex-gbp-a",
+  "ex-gbp-b",
+  "ex-gbp-c",
+  "ex-gbp-detail",
+  "ex-part6",
+  "ex-yt-def",
+  "ex-yt-prod-cirage",
+  "ex-yt-prod-semelles",
+  "ex-yt-prod-lacets",
+  "ex-yt-serv-ressemelage",
+  "ex-yt-serv-talons",
+  "ex-yt-serv-sacs",
+  "ex-yt-detail",
+  "ex-offsite",
+  "ex-choix",
+  "ex-ia"
+ ],
+ "sections": {
+  "s1": {
+   "description": "Ouverture : programme et déroulé de la journée.",
+   "start": "cover"
+  },
+  "s1a": {
+   "description": "Module 0 : SEO et GEO, de quoi parle-t-on ? Définitions, moteur, résultat, mini-exercice.",
+   "start": "div-intro"
+  },
+  "s1b": {
+   "description": "L’agence : mission, client, exemple de proposition, livrables, méthode et bonus de classe.",
+   "start": "mission"
+  },
+  "s1c": {
+   "description": "Exemple complet : la Cordonnerie Mercier, repris en entier (il est aussi présenté étape par étape dans les modules).",
+   "start": "exemple-13"
+  },
+  "s2": {
+   "description": "Module 1 : le marketing d’abord, cible, besoins, freins.",
+   "start": "div-marketing"
+  },
+  "s3": {
+   "description": "Module 2 : chercher en 2026, zéro clic, AI Overviews.",
+   "start": "div-chercher"
+  },
+  "s3b": {
+   "description": "Que faire pour chaque lieu de recherche : Google, assistants IA, Maps, YouTube. Ce qu’on peut faire, ce qu’on définit, puis l’exemple Mercier.",
+   "start": "faire-demarche"
+  },
+  "s3c": {
+   "description": "Apparté hors exercice : B2B, e-commerce, très gros sites, multilingue, puis visibilité hors site (backlinks, citations) et étape d’exercice.",
+   "start": "apparte-div"
+  },
+  "s4": {
+   "description": "Module 3 : le SEO en quatre piliers, intentions, requêtes et leviers à proposer.",
+   "start": "div-seo"
+  },
+  "s5": {
+   "description": "Module 4 : l’IA comme outil de SEO, workflow, garde-fous, prompts.",
+   "start": "div-ia"
+  },
+  "s6": {
+   "description": "Module 5 : GEO, être cité par les IA, leviers, protocole de test.",
+   "start": "div-geo"
+  },
+  "s7": {
+   "description": "Lancement du sprint : anatomie de page, autorité locale, consignes de la proposition.",
+   "start": "anatomie"
+  },
+  "s8": {
+   "description": "Jour 2 : finalisation, remise du livrable, grille, bilan et sources.",
+   "start": "div-j2"
+  }
+ },
+ "faces": {
+  "taviraj": {
+   "family": "Taviraj",
+   "href": "https://fonts.googleapis.com/css2?family=Taviraj:wght@300;400;500;600;700&display=swap"
+  },
+  "raleway": {
+   "family": "Raleway",
+   "href": "https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400..800;1,400..800&display=swap"
+  }
+ },
+ "designSystems": []
+}

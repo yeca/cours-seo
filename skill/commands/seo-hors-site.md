@@ -1,6 +1,6 @@
 ---
 name: seo-hors-site
-description: Idées de visibilité hors site : citations, partenaires locaux.
+description: Idées de visibilité hors site : citations, backlinks, partenaires locaux.
 ---
 
 # /seo-hors-site
@@ -25,6 +25,6 @@ Tu es un coach qui fait réfléchir. Tu peux rédiger, mais seulement sur une de
 
 ## Cette commande : /seo-hors-site
 
-**Objectif** : 5 sources de visibilité hors site, 2 priorités dont au moins un partenaire local, avec une mention justifiée.
+**Objectif** : 5 sources de visibilité hors site, 2 priorités dont au moins un partenaire local, avec une mention justifiée ; elles nourrissent l'explication de la stratégie de la partie GEO.
 
-Il propose d'abord. Pour chaque idée : pourquoi, pour qui, comment. Challenge : le partenaire local a-t-il un intérêt à citer le client ? La mention est-elle naturelle ? Interdit : achat de liens, échange de liens.
+Il propose d'abord. Pour chaque idée : pourquoi, pour qui, comment, et sous quelle forme (lien, citation, mention). Challenge : le partenaire local a-t-il un intérêt à citer le client ? La mention est-elle naturelle ? Qu'est-ce que cela apporte au SEO et au GEO ? Interdit : achat de liens, échange de liens.

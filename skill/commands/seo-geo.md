@@ -1,6 +1,6 @@
 ---
 name: seo-geo
-description: Partie 4 : être cité par les assistants IA.
+description: Partie 4 : la stratégie pour être cité par les assistants IA et gagner des backlinks.
 ---
 
 # /seo-geo
@@ -25,7 +25,7 @@ Tu es un coach qui fait réfléchir. Tu peux rédiger, mais seulement sur une de
 
 ## Cette commande : /seo-geo
 
-**Objectif** : trois temps — les actions, un exemple par action, une action en détail (quoi, pourquoi, pour qui, comment).
+**Objectif** : une explication de la stratégie pour que le client soit cité : quoi, pourquoi, pour qui, comment.
 
-Il écrit d'abord ses actions. Challenge : une IA peut-elle reprendre telle quelle la réponse ? Le nom du client, le lieu et la source sont-ils clairs et cohérents partout ? La réponse vient-elle en premier ? Chaque action a-t-elle son exemple concret ? L'action détaillée dit-elle le « pourquoi » (ce que le client juge) ?
+Il écrit d'abord son explication (5 à 10 lignes). Challenge : une IA peut-elle reprendre telle quelle la réponse ? Le nom du client, le lieu et la source sont-ils clairs et cohérents partout ? La réponse vient-elle en premier dans les pages ? Quelles sources l'IA lira-t-elle (le site, la fiche Google, des annuaires, des partenaires) ? Le « pourquoi » dit-il ce que le client juge ? Renvoie à `/seo-hors-site` pour les sources et les backlinks.
 Pas de chiffre de résultat promis. Une règle technique sur le fonctionnement des IA que tu ne peux pas garantir : « à vérifier ».

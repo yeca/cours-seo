@@ -1,0 +1,160 @@
+body{font-family:'Raleway',Arial,sans-serif;color:#131212}
+section{padding:128px 128px 160px;counter-increment:page}
+section::after{content:counter(page);position:absolute;right:128px;bottom:64px;font-size:28px;font-family:'Raleway',Arial,sans-serif;color:#6A5C60}
+.light{background:#FDF8F5}
+.alt{background:#F6EBE6}
+.dark{background:#121010}
+.acc{background:#5B1F33}
+.dark::after{color:#D6CDCB}
+.acc::after{color:#F3C9D3}
+
+h1{font-family:'Taviraj',Georgia,serif;font-size:112px;font-weight:300;line-height:1.05;margin:0 0 32px;color:#131212}
+h2{font-family:'Taviraj',Georgia,serif;font-size:64px;font-weight:300;line-height:1.12;margin:0 0 40px;color:#131212}
+h3{font-family:'Taviraj',Georgia,serif;font-size:36px;font-weight:400;line-height:1.15;margin:0 0 12px;color:#131212}
+.dark h1,.dark h2,.dark h3{color:#FDF8F5}
+
+p{font-size:32px;line-height:1.4;margin:0 0 18px;color:#131212}
+.dark p{color:#D6CDCB}
+.lead{font-size:40px;line-height:1.35}
+.dark .lead{color:#FDF8F5}
+.muted{color:#6A5C60}
+.dark .muted{color:#D6CDCB}
+.eyebrow{font-size:28px;font-weight:700;letter-spacing:3px;color:#C4153A;margin:0 0 20px}
+.dark .eyebrow{color:#FF6B88}
+.acc .eyebrow{color:#FFB3C4}
+.src{position:absolute;left:128px;bottom:64px;width:1500px;font-size:28px;line-height:1.3;margin:0;color:#6A5C60}
+.dark .src{color:#D6CDCB}
+
+ul,ol{font-size:30px;line-height:1.4;margin:0;padding-left:44px;color:#131212}
+li{margin:9px 0}
+.dark ul,.dark ol{color:#FDF8F5}
+
+.row{display:flex;gap:28px}
+.col{flex:1;min-width:0}
+.card{background:#FFFFFF;border:2px solid #EADDD7;border-radius:16px;padding:32px 36px}
+.card.d{background:#131212;border-color:#131212}
+.card.d h3{color:#FDF8F5}
+.card.d .tx,.card.d ul,.card.d li{color:#D6CDCB}
+.dark .card{background:#2B2627;border-color:#4A4244}
+.dark .card .tx{color:#D6CDCB}
+.tx{font-size:28px;line-height:1.4;margin:0;color:#131212}
+.tx.s{font-size:28px}
+
+.chip{display:inline-block;font-size:28px;font-weight:700;padding:8px 22px;border-radius:8px;background:#E51F48;color:#FFFFFF;margin:0 0 18px}
+.chip.t{background:#1F7A74;color:#FDF8F5}
+.acc .chip{background:#E51F48;color:#FFFFFF}
+.dark .chip{color:#FFFFFF}
+
+.badge{width:64px;height:64px;border-radius:32px;background:#E51F48;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.bn{margin:0;font-family:'Taviraj',Georgia,serif;font-size:30px;font-weight:700;color:#FFFFFF;line-height:1}
+
+.bignum{font-family:'Taviraj',Georgia,serif;font-size:300px;font-weight:700;line-height:1;margin:0;color:#FF6B88}
+.big2{font-size:60px;line-height:1.2;margin:0 0 40px}
+
+table{font-family:'Raleway',Arial,sans-serif;font-size:28px;color:#131212}
+th,td{padding:14px 20px}
+th{color:#FDF8F5;text-align:left}
+td{text-align:left}
+.th{background:#131212}
+
+.divider .eyebrow{margin-top:250px}
+.divider h1{font-size:120px}
+.divider .lead{width:1300px}
+
+.lrow{display:flex;align-items:center;gap:28px;background:#FFFFFF;border:2px solid #EADDD7;border-radius:14px;padding:16px 28px;margin:0 0 14px}
+.lt{font-size:30px;font-weight:700;margin:0 0 2px}
+.date{width:330px;text-align:right;font-size:28px;font-weight:700;color:#C4153A;margin:0}
+
+.mock{width:600px;background:#FFFFFF;border:2px solid #EADDD7;border-radius:16px;padding:24px}
+.mb{border-radius:14px;padding:12px 18px;margin:0 0 12px;display:flex;align-items:center;gap:16px}
+.mb .bn{font-size:28px}
+.mb .tx{font-size:28px}
+
+.code{background:#131212;border-radius:16px;padding:32px 36px}
+.code p{font-family:'Courier New',monospace;font-size:28px;line-height:1.45;color:#FDF8F5;margin:0}
+
+.c-card{position:absolute;left:1216px;top:200px;width:576px;height:250px;border:3px solid #FF6B88;border-radius:32px;background:#242021}
+.c-line{position:absolute;left:1264px;height:20px;border-radius:10px;background:#D6CDCB}
+.c-bar{position:absolute;left:1216px;height:72px;border-radius:20px;background:#332E2F}
+
+
+.fragment{opacity:0}
+.fragment.visible{opacity:1}
+
+.tag{display:inline-block;font-size:28px;font-weight:700;padding:6px 18px;border-radius:999px;border:2px solid #E51F48;color:#C4153A;margin:0}
+.dark .tag{color:#FF6B88}
+.kpi{font-family:'Taviraj',Georgia,serif;font-size:72px;font-weight:700;line-height:1;margin:0 0 10px;color:#C4153A}
+.dark .kpi{color:#FF6B88}
+.mini{font-size:28px;line-height:1.35;margin:0;color:#131212}
+.node{background:#FFFFFF;border:2px solid #EADDD7;border-radius:16px;padding:12px 20px;margin:0 0 12px}
+.node p{font-size:28px;margin:0;line-height:1.3}
+.node.n{background:#E51F48;border-color:#E51F48}
+.node.n p{color:#FFFFFF}
+.node.t{background:#1F7A74;border-color:#1F7A74}
+.node.t p{color:#FDF8F5}
+
+.hl{background:#FBD5DD;border-radius:6px;padding:0 6px;font-weight:700}
+.d .hl,.dark .hl{background:#E51F48;color:#131212}
+.t4 td,.t4 th{font-size:28px;padding:10px 16px;vertical-align:top}
+.t4 td b{font-weight:700}
+.pc{font-size:28px;line-height:1.35;margin:0 0 10px;color:#131212}
+.card .lab{font-size:28px;font-weight:700;letter-spacing:2px;color:#C4153A;margin:0 0 8px}
+.card.d .lab{color:#FF6B88}
+.card ul{font-size:28px}
+.card.d ul,.card.d li{color:#FDF8F5}
+
+.big{font-family:'Taviraj',Georgia,serif;font-size:48px;font-weight:400;line-height:1.1;margin:0;color:#131212}
+.mid{font-family:'Taviraj',Georgia,serif;font-size:36px;font-weight:400;line-height:1.15;margin:0;color:#131212}
+.sm{font-size:28px;line-height:1.35;margin:0;color:#6A5C60}
+.dark .big,.dark .mid,.tile.d .big,.tile.d .mid{color:#FDF8F5}
+.tile.d .sm,.dark .sm{color:#D6CDCB}
+.tile{background:#FFFFFF;border:2px solid #EADDD7;border-radius:16px;padding:24px 28px;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.tile.d{background:#131212;border-color:#131212}
+.tile.t{background:#1F7A74;border-color:#1F7A74}
+.tile.t .big,.tile.t .mid{color:#FDF8F5}.tile.t .sm{color:#E6F2F0}
+.search{display:flex;align-items:center;gap:14px;background:#FFFFFF;border:2px solid #EADDD7;border-radius:999px;padding:10px 24px;margin:0}
+.search p{font-size:28px;margin:0;color:#131212;line-height:1.2}
+.fear{display:inline-block;background:#FBDDE3;color:#8A1230;font-size:28px;font-weight:700;padding:8px 20px;border-radius:999px;margin:0}
+.ok{display:inline-block;background:#CFE8E4;color:#0F4A46;font-size:28px;font-weight:700;padding:8px 20px;border-radius:999px;margin:0}
+.pill{display:inline-block;background:#131212;color:#FDF8F5;font-size:28px;font-weight:700;padding:8px 20px;border-radius:999px;margin:0}
+.pill.o{background:#E51F48;color:#FFFFFF}
+.stack{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.nb{width:52px;height:52px;border-radius:26px;background:#E51F48;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.nb p{margin:0;font-family:'Taviraj',Georgia,serif;font-size:28px;font-weight:700;color:#FFFFFF;line-height:1}
+.thumb{width:100%;border-radius:18px;background:#131212;display:flex;align-items:center;justify-content:center;height:190px}
+
+/* Cas Mercier : fond rouge CREA, cartes crème */
+section.mercier{background:#E51F48}
+section.mercier::after{color:#FFFFFF}
+.mercier h1,.mercier h2,.mercier h3,.mercier p,.mercier ul,.mercier li{color:#FFFFFF}
+.mercier .eyebrow{color:#F3C9D3}
+.mercier .card h3,.mercier .tile h3{color:#131212}
+.mercier .card.d h3{color:#FDF8F5}
+.mercier .card p,.mercier .tile p,.mercier .card ul,.mercier .card li,.mercier .search p{color:#131212}
+.mercier .card.d p,.mercier .tile.d p,.mercier .card.d ul,.mercier .card.d li{color:#FDF8F5}
+.mercier .tile.d .search p{color:#131212}
+.mercier p.chip,.mercier p.pill.o,.mercier .nb p,.mercier .bn{color:#FFFFFF}
+.mercier p.pill{color:#FDF8F5}
+.mercier p.pill.o{color:#FFFFFF}
+.mercier p.fear{color:#8A1230}
+.mercier p.ok{color:#0F4A46}
+.mercier .thumb p{color:#FDF8F5}
+.mercier p.mtag{position:absolute;top:44px;right:128px;display:inline-block;margin:0;font-size:28px;font-weight:700;padding:6px 20px;border-radius:999px;background:#FFFFFF;color:#E51F48}
+.mercier .mtags{position:absolute;top:44px;right:128px;display:flex;gap:12px}
+.mercier .mtags p.mtag{position:static}
+.mercier .mtags p.mtag.who{background:#131212;color:#FFFFFF}
+.mercier [style*="background:#FFFFFF"] p,.mercier [style*="background:#FFFFFF"] li,.mercier [style*="background:#F6EBE6"] p,.mercier [style*="background:#CFE8E4"] p,.mercier [style*="background:#D6CDCB"] p{color:#131212}
+.mercier [style*="background:#131212"] p,.mercier [style*="background:#E51F48"] p{color:#FFFFFF}
+.mercier .hl{color:#131212}
+
+/* Thème CREA : fond sombre, serif léger, rouge CREA, cartes arrondies */
+.acc h1,.acc h2,.acc>p,.acc>ol,.acc>ul,.acc li,.acc .col>ol,.acc .col>ul,.acc .col>p{color:#FFFFFF}
+.acc .card p,.acc .card li,.acc .card ul,.acc .tile p,.acc .tile li{color:#131212}
+.acc .card h3{color:#131212}
+.acc .card .chip,.acc .tile .chip{background:#E51F48;color:#fff}
+.dark .card,.card.d,.tile.d{background:linear-gradient(145deg,#3A3536,#242021)}
+.dark .card{border-color:#4A4244}
+h1 em,h2 em,h3 em,.em{font-style:italic;font-weight:700;color:#7A2B45}
+.dark h1 em,.dark h2 em,.dark .em{color:#FF6B88}
+section.mercier h1,.mercier h2,.mercier h3{font-weight:300}
+.mercier .card h3,.mercier .tile h3{font-weight:400}

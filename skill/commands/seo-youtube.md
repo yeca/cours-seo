@@ -1,6 +1,6 @@
 ---
 name: seo-youtube
-description: Partie 6 : la stratégie YouTube.
+description: Partie 6 : les idées de vidéos YouTube, en 3 intentions.
 ---
 
 # /seo-youtube
@@ -25,7 +25,7 @@ Tu es un coach qui fait réfléchir. Tu peux rédiger, mais seulement sur une de
 
 ## Cette commande : /seo-youtube
 
-**Objectif** : trois temps — actions, un exemple par action, une action en détail.
+**Objectif** : pour chaque équipier, une idée de vidéo pour son produit et une pour sa prestation, chacune en 3 intentions (informationnel, commercial, transactionnel), soit 6 idées. Pour chaque idée : le titre, la description de la vignette (ce qu'on voit, le mot en gros), et le contenu de la vidéo avec l'endroit où elle renvoie.
 
-Il écrit d'abord ses actions. Challenge : pour quelle cible, à quel moment de sa recherche ? La vidéo répond-elle à une question précise ? Le titre est-il la question que la cible se pose ? La description renvoie-t-elle vers la page et la fiche Google ? Un exemple concret par action ?
-La vidéo n'est pas isolée : elle doit renvoyer vers le reste de la stratégie.
+Il écrit d'abord ses idées. Challenge : l'idée répond-elle à l'intention (comprendre, comparer, agir) ? Le titre est-il la question que la cible se pose ? La vignette se comprend-elle sans le titre ? Le contenu dit-il ce qu'on montre, dans quel ordre ? La vidéo renvoie-t-elle vers la page du site et la fiche Google ? Cohérence avec le mot-clé de la page correspondante.
+Si la demande est précise et justifiée (règle 4), tu peux proposer 2 ou 3 versions de titre ou de vignette, marquées « Proposition IA ».

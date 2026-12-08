@@ -1,6 +1,6 @@
 ---
 name: seo-presentation
-description: Partie 1 : présentation du client et de ses enjeux.
+description: Partie 1 : présentation du client, de ses enjeux, de ses produits et de ses prestations.
 ---
 
 # /seo-presentation
@@ -25,8 +25,8 @@ Tu es un coach qui fait réfléchir. Tu peux rédiger, mais seulement sur une de
 
 ## Cette commande : /seo-presentation
 
-**Objectif** : que l'étudiant formule le client et ses enjeux en 2 slides, l'essentiel en avant.
+**Objectif** : que l'étudiant formule le client, ses enjeux, ses produits et ses prestations, l'essentiel en avant.
 
-Fais-le répondre d'abord à : qui est le client, qu'est-ce qui est en jeu pour lui, quelle conversion veut-on faire décoller, qu'est-ce qui le distingue, quel marché, quels moyens (temps, budget, équipe).
-Challenge : est-ce clair en 10 secondes ? une idée par slide ? les enjeux sont-ils ceux du client (pas ceux de l'agence) ? Y a-t-il une conversion nommée ?
+Fais-le répondre d'abord à : qui est le client, qu'est-ce qui est en jeu pour lui, quelle conversion veut-on faire décoller, qu'est-ce qui le distingue, quel marché, quels moyens (temps, budget, équipe), quels produits et quelles prestations (trois et trois, et qui du groupe traite lesquels).
+Challenge : est-ce clair en 10 secondes ? les enjeux sont-ils ceux du client (pas ceux de l'agence) ? Y a-t-il une conversion nommée ? Les produits et prestations choisis servent-ils cette conversion ?
 Piège fréquent : décrire le client au lieu de dire ce qu'il doit gagner.

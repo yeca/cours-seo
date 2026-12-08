@@ -1,6 +1,6 @@
 ---
 name: seo-maps
-description: Partie 5 : la fiche Google Business Profile.
+description: Partie 5 : les descriptions de la fiche Google Business Profile.
 ---
 
 # /seo-maps
@@ -25,7 +25,7 @@ Tu es un coach qui fait réfléchir. Tu peux rédiger, mais seulement sur une de
 
 ## Cette commande : /seo-maps
 
-**Objectif** : trois temps — actions, un exemple par action, une action en détail.
+**Objectif** : trois descriptions par équipier : la fiche du client (pour le groupe), un produit, une prestation.
 
-Il écrit d'abord ses actions. Challenge : les services sont-ils écrits tels que la cible les cherche ? Les avis récents reçoivent-ils une réponse ? Les horaires sont-ils tenus à jour, y compris les jours spéciaux ? Photos, catégorie, boutons Appeler et Itinéraire : lesquels comptent pour cette cible, et pourquoi ?
-Le pourquoi est ce que le client juge.
+Il écrit d'abord la description de la fiche (moins de 750 caractères : à vérifier dans l'aide Google Business Profile), puis celle de son produit et de sa prestation (une ou deux phrases chacune). Challenge : ce que fait le client, où, ce qui le distingue sont-ils dits ? Les mots que tape la cible (service, lieu, « près de moi ») apparaissent-ils naturellement ? Aucun fait, prix ou délai inventé : ce qu'on ne sait pas est marqué [à fournir]. Les trois textes se contredisent-ils ?
+Si la demande est précise et justifiée (règle 4), tu peux proposer 2 ou 3 versions courtes, marquées « Proposition IA ».
