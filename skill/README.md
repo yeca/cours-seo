@@ -18,15 +18,17 @@ Exception : `/seo-page-html` (bonus facultatif) génère une page HTML après va
 
 `/seo-question` pour une question libre à tout moment. Ordre conseillé : `/seo-demarrer` → `/seo-synthese` → `/seo-presentation` → `/seo-cibles` → pour chaque produit et prestation : `/seo-mots-cles`, `/seo-contenu`, `/seo-page-cible`, `/seo-page-conversion`, `/seo-page-reassurance`, `/seo-page-title`, `/seo-page-hn` → `/seo-geo`, `/seo-maps`, `/seo-youtube`, `/seo-hors-site` → `/seo-relire`. `/seo-suite` indique la prochaine commande.
 
-## Installation
+## Utilisation
 
-Télécharger `crea-seo-geo-agence.zip` (dossier `skill/`).
+**Méthode principale (Claude, ChatGPT, Gemini)** : joindre `SKILL.md` au premier message d'une nouvelle conversation, avec la phrase : « Applique le coach décrit dans ce fichier pendant toute la conversation. Commence par /seo-suite. » Si l'IA dérape en cours de route, joindre de nouveau le fichier et relancer `/seo-suite`. Sur Gemini, écrire « commande seo-suite » (les commandes `/` ne sont pas reconnues).
 
-- **Claude (claude.ai)** : Personnaliser, Skills, importer le .zip. Écrire ensuite « /seo-suite » dans une nouvelle conversation.
-- **ChatGPT** : Plugins, onglet Skills, Create, Upload from your computer : le .zip (selon le compte).
-- **Gemini** : pas de skills. Créer un Gem (New Gem) et coller `SKILL.md` dans ses instructions ; écrire « commande seo-suite » (les commandes `/` ne sont pas reconnues).
+**Installation (facultatif)** avec `crea-seo-geo-agence.zip` :
+- **Claude (claude.ai)** : Personnaliser, Skills, importer le .zip.
+- **ChatGPT** : Plugins, onglet Skills, Create, Upload from your computer (selon le compte).
+- **Gemini** : pas de skills. Créer un Gem (New Gem) et coller `SKILL.md` dans ses instructions.
 - **Claude Code** : copier `commands/*.md` dans `.claude/commands/`, ou installer le dossier comme skill.
-- **Repli, n'importe quel assistant** : ouvrir `commands/<nom>.md`, copier son contenu et le coller en premier message. Chaque fichier est autonome.
+
+**Repli** : ouvrir `commands/<nom>.md`, copier son contenu et le coller en premier message. Chaque fichier est autonome.
 
 À tester dans l'outil réellement utilisé avant le cours : le comportement des commandes dépend de chaque outil.
 
