@@ -97,7 +97,6 @@
   "aio-france",
   "change-reste",
   "faire-demarche",
-  "faire-seo",
   "faire-intentions",
   "faire-seo-intentions",
   "faire-seo-contenu",
@@ -212,16 +211,12 @@
    "description": "L’agence : mission, client, exemple de proposition, livrables, méthode et bonus de classe.",
    "start": "mission"
   },
-  "s1c": {
-   "description": "Exemple complet : la Cordonnerie Mercier, repris en entier (il est aussi présenté étape par étape dans les modules).",
-   "start": "exemple-13"
-  },
   "s2": {
    "description": "Module 1 : le marketing d’abord, cible, besoins, freins.",
    "start": "div-marketing"
   },
   "s3": {
-   "description": "Module 2 : chercher en 2026, zéro clic, AI Overviews.",
+   "description": "Module 2 : chercher en 2027, zéro clic, AI Overviews.",
    "start": "div-chercher"
   },
   "s3b": {
