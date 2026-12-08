@@ -12,7 +12,7 @@
   ]
  },
  "title": "Cours SEO & GEO – CREA Genève",
- "cover": "cover",
+ "cover": "exemple-13",
  "order": [
   "exemple-13",
   "ex-part1",
@@ -33,7 +33,6 @@
   "ex-serv-talons",
   "ex-serv-sacs",
   "ex-part3",
-  "ex-seo-def",
   "ex-seo-int-prod-cirage",
   "ex-seo-int-prod-semelles",
   "ex-seo-int-prod-lacets",
@@ -56,6 +55,7 @@
   "ex-ia-def",
   "ex-geo-strategie",
   "ex-geo-detail",
+  "ex-offsite",
   "ex-part5",
   "ex-maps-def",
   "ex-gbp-description",
@@ -71,65 +71,9 @@
   "ex-yt-serv-ressemelage",
   "ex-yt-serv-talons",
   "ex-yt-serv-sacs",
-  "ex-yt-detail",
-  "ex-offsite",
-  "ex-choix",
-  "ex-ia"
+  "ex-yt-detail"
  ],
- "sections": {
-  "s1": {
-   "description": "Ouverture : programme et déroulé de la journée.",
-   "start": "cover"
-  },
-  "s1a": {
-   "description": "Module 0 : SEO et GEO, de quoi parle-t-on ? Définitions, moteur, résultat, mini-exercice.",
-   "start": "div-intro"
-  },
-  "s1b": {
-   "description": "L’agence : mission, client, exemple de proposition, livrables, méthode et bonus de classe.",
-   "start": "mission"
-  },
-  "s1c": {
-   "description": "Exemple complet : la Cordonnerie Mercier, repris en entier (il est aussi présenté étape par étape dans les modules).",
-   "start": "exemple-13"
-  },
-  "s2": {
-   "description": "Module 1 : le marketing d’abord, cible, besoins, freins.",
-   "start": "div-marketing"
-  },
-  "s3": {
-   "description": "Module 2 : chercher en 2026, zéro clic, AI Overviews.",
-   "start": "div-chercher"
-  },
-  "s3b": {
-   "description": "Que faire pour chaque lieu de recherche : Google, assistants IA, Maps, YouTube. Ce qu’on peut faire, ce qu’on définit, puis l’exemple Mercier.",
-   "start": "faire-demarche"
-  },
-  "s3c": {
-   "description": "Apparté hors exercice : B2B, e-commerce, très gros sites, multilingue, puis visibilité hors site (backlinks, citations) et étape d’exercice.",
-   "start": "apparte-div"
-  },
-  "s4": {
-   "description": "Module 3 : le SEO en quatre piliers, intentions, requêtes et leviers à proposer.",
-   "start": "div-seo"
-  },
-  "s5": {
-   "description": "Module 4 : l’IA comme outil de SEO, workflow, garde-fous, prompts.",
-   "start": "div-ia"
-  },
-  "s6": {
-   "description": "Module 5 : GEO, être cité par les IA, leviers, protocole de test.",
-   "start": "div-geo"
-  },
-  "s7": {
-   "description": "Lancement du sprint : anatomie de page, autorité locale, consignes de la proposition.",
-   "start": "anatomie"
-  },
-  "s8": {
-   "description": "Jour 2 : finalisation, remise du livrable, grille, bilan et sources.",
-   "start": "div-j2"
-  }
- },
+ "sections": {},
  "faces": {
   "taviraj": {
    "family": "Taviraj",
