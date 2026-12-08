@@ -134,6 +134,9 @@
   "m-ex-ia-def",
   "m-ex-geo-strategie",
   "m-ex-geo-detail",
+  "offsite-besoin",
+  "offsite-exercice",
+  "m-ex-offsite",
   "local",
   "faire-maps",
   "exercice-maps",
@@ -160,9 +163,6 @@
   "apparte-ecommerce",
   "apparte-gros-sites",
   "apparte-multilingue",
-  "offsite-besoin",
-  "offsite-exercice",
-  "m-ex-offsite",
   "div-seo",
   "piliers",
   "recette-seo",
@@ -224,7 +224,7 @@
    "start": "faire-demarche"
   },
   "s3c": {
-   "description": "Apparté hors exercice : B2B, e-commerce, très gros sites, multilingue, puis visibilité hors site (backlinks, citations) et étape d’exercice.",
+   "description": "Apparté hors exercice : B2B, e-commerce, très gros sites, multilingue.",
    "start": "apparte-div"
   },
   "s4": {
