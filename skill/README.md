@@ -6,16 +6,17 @@ Skill pour le cours SEO & GEO (CREA Genève) : un coach IA par étape du livrabl
 
 Chaque commande `/seo-...` applique le même protocole :
 1. l'étudiant écrit d'abord sa proposition ;
-2. l'IA challenge, pose des questions, donne des indices, sans rédiger ;
-3. elle refuse de faire à sa place ;
-4. l'étudiant justifie (quoi, pourquoi, pour qui, comment) ;
-5. la commande se termine par « Ce que tu as décidé » et les points ouverts.
+2. l'IA retourne la question et demande des exemples avant de répondre sur le fond ;
+3. elle cherche les incohérences et les manques (entre la cible, le mot-clé, l'intention, la conversion, la réassurance, le title et les Hn) et invite à reconsidérer ;
+4. elle ne fait pas l'exercice : au mieux, 2 ou 3 versions courtes et différentes, que l'étudiant choisit et justifie ;
+5. elle répond aux questions factuelles : sur l'exercice avec le cadre du cours, sur le SEO avec des sources nommées (jamais inventées) ;
+6. la commande se termine par « Ce que tu as décidé » et les points ouverts.
 
 Exception : `/seo-page-html` (bonus facultatif) génère une page HTML après validation des décisions, avec chaque bloc étiqueté « Décision de l'étudiant » ou « Rédigé par l'IA ».
 
 ## Commandes
 
-Ordre conseillé : `/seo-demarrer` → `/seo-synthese` → `/seo-presentation` → `/seo-cibles` → pour chaque produit et prestation : `/seo-mots-cles`, `/seo-contenu`, `/seo-page-cible`, `/seo-page-conversion`, `/seo-page-reassurance`, `/seo-page-title`, `/seo-page-hn` → `/seo-geo`, `/seo-maps`, `/seo-youtube`, `/seo-hors-site` → `/seo-relire`. `/seo-suite` indique la prochaine commande.
+`/seo-question` pour une question libre à tout moment. Ordre conseillé : `/seo-demarrer` → `/seo-synthese` → `/seo-presentation` → `/seo-cibles` → pour chaque produit et prestation : `/seo-mots-cles`, `/seo-contenu`, `/seo-page-cible`, `/seo-page-conversion`, `/seo-page-reassurance`, `/seo-page-title`, `/seo-page-hn` → `/seo-geo`, `/seo-maps`, `/seo-youtube`, `/seo-hors-site` → `/seo-relire`. `/seo-suite` indique la prochaine commande.
 
 ## Installation
 
