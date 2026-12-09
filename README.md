@@ -1,5 +1,7 @@
 # Cours SEO & GEO – CREA Genève
 
+## https://github.com/yeca/cours-seo/
+
 Simulation d'agence SEO + GEO (9 décembre 2026 et 11 janvier 2027) autour d'un client fictif, la Cordonnerie Mercier.
 
 ## Contenu du dépôt
